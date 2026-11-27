@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#faf8f1">
+  <meta name="description" content="Registro Rápido. Um espaço de trabalho para artistas e gravadoras organizarem faixas, créditos e convites.">
+  <title>Registro Rápido</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect x='1' y='1' width='46' height='46' rx='10' fill='%23ffda38' stroke='%231a1816' stroke-width='2'/%3E%3Cpath d='M26 7 12 27h11l-2 14 15-20H25Z' fill='%231a1816'/%3E%3C/svg%3E">
+  <style>/* STYLES */</style>
+</head>
+<body>
+  <a class="skip-link" href="#principal">Pular para o conteúdo</a>
+  <header class="topbar">
+    <button type="button" class="brand" data-action="nav" data-tab="records" aria-label="Registro Rápido, início">
+      <span class="brand-icon" aria-hidden="true"><span></span></span>
+      <span class="wordmark">registro<br>rápido<span>.</span></span>
+    </button>
+    <div class="topbar-main">
+      <div class="workspace" id="workspace"></div>
+      <div class="topbar-controls">
+        <div class="mode-switch" id="mode-switch" role="group" aria-label="Perfil de trabalho"></div>
+        <button type="button" class="icon-button notification-button" data-action="notifications" id="notifications-button" aria-label="Notificações"></button>
+        <button type="button" class="avatar top-avatar" data-action="account" id="account-button" aria-label="Minha conta"></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="shell">
+    <aside class="sidebar" aria-label="Área de trabalho">
+      <nav class="side-nav" id="side-nav" aria-label="Menu principal"></nav>
+      <div class="sidebar-bottom">
+        <button type="button" class="help-card" data-action="help" id="help-card"></button>
+        <span class="storage-note" id="storage-note"></span>
+      </div>
+    </aside>
+    <main class="main" id="principal" tabindex="-1"></main>
+  </div>
+
+  <button type="button" class="reclaim-button" data-action="reclaim" id="reclaim-button"></button>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="noscript">Ative o JavaScript no navegador para usar o Registro Rápido.</p></noscript>
+  <script>/* APPLICATION */</script>
+</body>
+</html>
